@@ -1,0 +1,8 @@
+{
+    "type": "CheapoCAA.ESP32-S3",
+    "version": "1.0.0",
+    "host": "hcomet.github.io",
+    "port": 443,
+    "bin": "/CheapoCAA/firmware/CheapoCAA.ESP32-S3.bin",
+    "littlefs": "/CheapoCAA/firmware/CheapoCAA.littlefs.bin"
+}

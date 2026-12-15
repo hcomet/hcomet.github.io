@@ -5,13 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="">
     <title>hcomet - Projects</title>
+    <link rel="icon" type="image/png" href="/images/favicon.png?v=2">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@docsearch/css@3">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   </head>
-  <body class="d-flex text-center text-bg-dark bg" style="background-image: url('./images/Elephant-Trunk-2023-11.jpg');background-repeat:no-repeat;
+  <body class="d-flex text-center text-bg-dark bg" style="background-image: url('/images/Elephant-Trunk-2023-11.jpg');background-repeat:no-repeat;
   background-size:cover;background-position:center;">
 <div class="container-lg d-flex w-200 h-100 p-3 mx-auto flex-column">
-  <main class="px-10">
+  <main class="flex-grow-1 overflow-y-auto">
     <h1 class="pt-3">hcomet - DIY for the fun of it.</h1>
     <p class="lead m-auto w-75 align-self-center">I enjoy combining my interest in astrophotography with software development, ESP32 boards, CAD, CNC and 3D printing to 
       design and build projects for fun.
@@ -21,35 +22,53 @@
   <div class="row">
     <div class="col-sm">
       <a href="https://github.com/hcomet/CheapoDC">
-      <img src="./images/cheapodc.png" class="img-fluid rounded" alt="CheapoDC">
+      <img src="/images/cheapodc.png" class="img-fluid rounded" alt="CheapoDC">
       </a>
       <h2 class="pt-3">Cheapo Dew Controller</h2>
-      <p class="fw-medium fs-5 text-start">The Cheapo Dew Controller, or CheapoDC, is a low cost, easy to build DIY astrophotography dew controller based on an ESP32-C3 mini. 
-        A <a href="https://www.indilib.org/aux/cheapodc-dew-controller.html" class="link-light" target="_blank">driver</a> is available for 
+      <p class="fw-medium fs-5 text-start ms-3">The Cheapo Dew Controller, or CheapoDC, is a low cost, easy to build DIY astrophotography dew controller based on an ESP32-C3 mini. 
+        A <a href="https://drivers.indilib.org/observatory-controllers/generic/cheapodc/cheapodc/" class="link-light" target="_blank">driver</a> is available for 
         <a href="https://www.indilib.org/" class="link-light" target="_blank">INDI</a>, the open source library for control and automation of astronomical devices.</p>
-        <div class="w-50 mx-auto">
+        <div class="w-75 mx-auto">
           <ul class="list-group">
             <a href="https://github.com/hcomet/CheapoDC" class="list-group-item list-group-item-action">Repository</a>
-            <a href="./CheapoDC/CheapoDCBuild.html" class="list-group-item list-group-item-action">Example Build</a>
-            <a href="./CheapoDC/CheapoDCFlash.html" class="list-group-item list-group-item-action">Web Flash</a>
-            <a href="./CheapoDC/CheapoDCWebUpdate.html" class="list-group-item list-group-item-action">Web OTA Update</a>
-            <a href="./CheapoDC/indi/CheapoDC.html" class="list-group-item list-group-item-action">INDI Driver Documentation</a>
+            <a href="/CheapoDC/CheapoDCBuild.html" class="list-group-item list-group-item-action">Example Build</a>
+            <a href="/CheapoDC/CheapoDCFlash.html" class="list-group-item list-group-item-action">Web Flash</a>
+            <a href="/CheapoDC/CheapoDCWebUpdate.html" class="list-group-item list-group-item-action">Web OTA Update</a>
+            <a href="/CheapoDC/indi/CheapoDC.html" class="list-group-item list-group-item-action">INDI Driver Documentation</a>
           </ul>
         </div>
         
       </div>
-      <div class="col-sm-1"></div>
     <div class="col-sm"> 
       <a href="https://github.com/hcomet/cydWeeWX">
-      <img src="./images/cydWeeWX.png" class="img-fluid rounded" alt="cydWeeWX">
+      <img src="/images/cydWeeWX.png" class="img-fluid rounded" alt="cydWeeWX">
       </a>
       <h2 class="pt-3">cydWeeWX Weather Display</h2>
-      <p class="fw-medium fs-5 text-start">Simple WeeWX Weather Display for the <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display" class="link-light" target="_blank">
+      <p class="fw-medium fs-5 text-start ms-3">Simple WeeWX Weather Display for the <a href="https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display" class="link-light" target="_blank">
         ESP32 Cheap Yellow Display (CYD)</a> Works with the <a href="https://www.weewx.com/" class="link-light" target="_blank">WeeWX</a> open source weather 
         software for your weather station.</p>
-      <div class="w-50 mx-auto">
+      <div class="w-75 mx-auto">
           <ul class="list-group">
             <a href="https://github.com/hcomet/cydWeeWX" class="list-group-item list-group-item-action">Repository</a>
+          </ul>
+      </div>
+    </div>
+    <div class="col-sm"> 
+      <a href="https://github.com/hcomet/CheapoCAA">
+      <img src="/images/cheapocaa.png" class="img-fluid rounded" alt="CheapoCAA">
+      </a>
+      <h2 class="pt-3">Cheapo Camera Angle Adjuster</h2>
+      <p class="fw-medium fs-5 text-start ms-3">The Cheapo Camera Angle Adjuster or CheapoCAA is a build-it-yourself astrophotography camera
+                    rotator. CheapoCAA comes with <a href="https://ASCOM-standards.org/About/Overview.htm" 
+                    class="link-light" target="_blank" rel="noopener noreferrer">ASCOM Alpaca</a> support built in and an
+                    <a href="https://www.indilib.org/" class="link-light" target="_blank">INDI</a> driver in development.</p>
+      <div class="w-75 mx-auto">
+          <ul class="list-group">
+            <a href="https://github.com/hcomet/CheapoCAA" class="list-group-item list-group-item-action">Repository</a>
+            <a href="/CheapoCAA/CheapoCAABuild.html" class="list-group-item list-group-item-action">Example Build</a>
+            <a href="/CheapoCAA/CheapoCAAUserGuide.html" class="list-group-item list-group-item-action">User Guide</a>
+            <a href="/CheapoCAA/CheapoCAAFlash.html" class="list-group-item list-group-item-action">Web Flash</a>
+            <a href="/CheapoCAA/CheapoCAAWebUpdate.html" class="list-group-item list-group-item-action">Web OTA Update</a>
           </ul>
       </div>
     </div>
@@ -58,7 +77,7 @@
   </main>
 
   <footer class="mt-auto text-white-50">
-    <p>&copy;2025 - <a href="https://github.com/hcomet" class="text-white">hcomet</a>.</p>
+    <p>&copy;2026 - <a href="https://github.com/hcomet" class="text-white">hcomet</a>.</p>
   </footer>
 </div>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>

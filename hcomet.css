@@ -1,0 +1,26 @@
+
+html {
+    scroll-behavior: smooth;
+}
+.popover-image {
+    max-height: 65vh;
+    height: auto; 
+    object-fit: contain;
+}
+.p30-popover, .p50-popover, .p70-popover {
+    --bs-popover-border-color: #484e89;
+    --bs-popover-bg: #efedff;
+    --bs-popover-header-bg: #484e89;
+    --bs-popover-header-color: var(--bs-white);
+    --bs-popover-body-padding-x: .5rem;
+    --bs-popover-body-padding-y: .5rem;
+}
+.p30-popover {
+    --bs-popover-max-width: 30%;
+}
+.p50-popover {
+    --bs-popover-max-width: 50%;
+}
+.p70-popover {
+    --bs-popover-max-width: 70%;
+}

@@ -1,0 +1,16 @@
+{
+    "name": "CheapoCAA",
+    "version": "1.0.0",
+    "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        { "path": "./firmware/CheapoCAA.ESP32-S3.bootloader.bin", "offset": 0 },
+        { "path": "./firmware/CheapoCAA.ESP32-S3.partitions.bin", "offset": 32768 },
+        { "path": "./firmware/boot_app0.bin", "offset": 57344 },
+        { "path": "./firmware/CheapoCAA.ESP32-S3.bin", "offset": 65536 },
+        { "path": "./firmware/CheapoCAA.littlefs.bin", "offset": 3997696 }
+      ]
+    }
+  ]
+}

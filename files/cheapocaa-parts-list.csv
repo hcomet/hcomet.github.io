@@ -1,0 +1,30 @@
+Item,Quantity,Cost,Comments,Link
+Electronics,,,,
+ESP32-S3 SuperMini,1, $3.50 ,Often comes with the pin headers needing to be soldered.,https://www.aliexpress.com/item/1005008610340824.html
+ESP32-S3 SuperMini Expansion Board,1, $2.50 ,May be available bundled with the ESP32-S3 SuperMini.,https://www.aliexpress.com/item/1005008610340824.html
+TMC2209 Breakout Board,1, $9.00 ,Not available from AliExpress as it is an Adafruit product.,https://www.adafruit.com/product/6121
+LM2596,1, $1.50 ,DC-to-DC buck converter to reduce 12 volt input to 5 volts for the ESP32-S3. Needs to be set to correct output voltage before use.,https://www.aliexpress.com/item/1005007500404686.html
+12 volt Barrel Jack,1, $1.00 ,5.5 mm x 2.1 mm barrel jack. Used to connect 12 volt power supply to the CheapoCAA.,https://www.aliexpress.com/item/32799292477.html
+Rocker Switch,1, $0.50 ,SPST rocker switch.,https://www.aliexpress.com/item/1005007535362423.html
+Limit Switch,1, $0.25 ,The limit switch is a compact micro switch roughly 12 mm x 6 mm x 6 mm used to home the CheapoCAA. The micro switch must be equipped with a roller lever arm to function properly.,https://www.aliexpress.com/item/1005005596552328.html
+DS18B20,1, $1.50 ,Temperature sensor used to monitor the temperature of the stepper motor.,https://www.aliexpress.com/item/1005008953446219.html
+1 KΩ resistor,1, $0.10 ,Used to create the UART interface wire for connecting the ESP32-S3 and TMC2209. Getting a kit with an assortment of ¼W resistors may be an option.,https://www.aliexpress.com/item/1005007714306585.html
+4.7 KΩ resistor,1, $0.10 ,Used as a pull-up resistor for the 1-Wire interface to the DS18B20. Getting a kit with an assortment of ¼W resistors may be an option.,https://www.aliexpress.com/item/1005007714306585.html
+Dupont jumpers,1, $2.00 ,"Package of 20, female-to-female Dupont jumpers, 10 cm long.",https://www.aliexpress.com/item/1005004647016228.html
+Mechanical,,,,
+AliExpress Manual CAA,1, $40.00 ,AliExpress CAA (Camera Angle Adjuster) used as the base for the CheapoCAA. The 3D-printed case is designed to fit this CAA. Note that it is available from many AliExpress vendors.,https://www.aliexpress.com/item/1005006016234661.html
+NEMA 17 Stepper Motor,1, $9.00 ,"NEMA 17 Stepper Motor (17HS4023 shown) 23 mm wide, 5 mm x 22 mm D shaft, 1A, 1.8° per step. Any NEMA 17 stepper motor with similar specifications should work. Shaft length should not be longer than 22 mm and motor width should not be wider than 23 mm. Shaft diameter and toothed pulley bore diameter must match.",https://www.aliexpress.com/item/1005005742670433.html
+16T GT2 6 mm Pulley,1, $1.50 ,"A 16 tooth, 5 mm bore pulley for GT2 x 6 mm timing belts. Pulley bore must match the stepper motor drive shaft diameter.",https://www.aliexpress.com/item/32781681772.html
+GT2 Idler Pulley,2, $2.00 ,"Idler pulley for GT2 6 mm timing belt. No teeth, 16T equivalent size with 3 mm bore.",https://www.aliexpress.com/item/1005006152538971.html
+440 mm - 6 mm GT2 Belt,1, $2.50 ,"Continuous 6 mm GT2 belt, 440 mm long.",https://www.aliexpress.com/item/1005005592737402.html
+4 mm OD PTFE Tubing,1, $2.50 ,300 mm long piece of standard 4 mm OD PTFE filament feeder tube for a 3D printer. Used for rotator primary bearing.,https://www.aliexpress.com/item/1005006242932887.html
+Fasteners,,,Fasteners may be cheaper to acquire locally at a specialty fastener supplier or hardware store especially in lower quantities.,
+M3 x 6 mm Countersunk Screw,20, $1.00 ,,https://www.aliexpress.com/item/4001199728978.html
+M3 x 16 mm Countersunk Screw,5, $1.00 ,,https://www.aliexpress.com/item/4001199728978.html
+M3 x 6 mm Socket Head Screw,4, $1.00 ,,https://www.aliexpress.com/item/1005007593838226.html
+M3 x 12 mm Socket Head Screw,4, $1.00 ,,https://www.aliexpress.com/item/1005007593838226.html
+M3 x 30 mm Socket Head Screw,2, $1.00 ,,https://www.aliexpress.com/item/1005007593838226.html
+M2.5 x 6 mm Countersunk Screw,2, $1.00 ,,https://www.aliexpress.com/item/4001199728978.html
+M2 x 6 mm Socket Head Screw,5, $1.00 ,,https://www.aliexpress.com/item/1005007593838226.html
+M3 Nut,11, $1.00 ,,https://www.aliexpress.com/item/1005007694230467.html
+M3 Washer,6, $1.00 ,,https://www.aliexpress.com/item/1005001639152016.html
